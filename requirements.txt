@@ -1,0 +1,2 @@
+mediapipe==0.10.21
+dbus-next==0.2.3
