@@ -43,3 +43,7 @@ application.
 
 The first run may feel sensitive; keep your hand within the camera view and
 use small movements.
+
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor guidelines and the [open task backlog](https://github.com/divyam-builds/wayland-air-mouse/issues).
