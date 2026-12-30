@@ -45,6 +45,25 @@ The first run may feel sensitive; keep your hand within the camera view and
 use small movements.
 
 
+## Testing gestures
+
+From the repository root, run these commands locally or in CI:
+
+```sh
+python -m pip install numpy
+python -m unittest discover -s tests
+```
+
+The tests pass synthetic hand landmarks to the same classifier the app uses.
+They need no camera, model download, Wayland session, or desktop permissions.
+
+For an optional camera check on Wayland, start the app as described above.
+Point at an empty part of the desktop and check the live mode in the preview.
+Try a thumb-index pinch, the three-finger right click, and two-finger scrolling.
+Return to pointing between gestures. Hold an open palm and then a closed fist
+for about a second each; check that the launcher and desktop overview open
+respectively. Press **Q** to exit. Do not record or upload camera frames.
+
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor guidelines and the [open task backlog](https://github.com/The-DivyamAgarwal/wayland-air-mouse/issues).
 
