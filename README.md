@@ -47,3 +47,8 @@ use small movements.
 
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor guidelines and the [open task backlog](https://github.com/The-DivyamAgarwal/wayland-air-mouse/issues).
+
+## License
+
+This project is dual licensed under the MIT License and the GNU General Public License v3.0. You may choose either license. See [LICENSE-MIT](LICENSE-MIT) and [LICENSE-GPL](LICENSE-GPL) for the full texts.
+
