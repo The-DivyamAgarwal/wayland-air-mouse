@@ -46,4 +46,4 @@ use small movements.
 
 
 ## Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor guidelines and the [open task backlog](https://github.com/divyam-builds/wayland-air-mouse/issues).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor guidelines and the [open task backlog](https://github.com/The-DivyamAgarwal/wayland-air-mouse/issues).
